@@ -8,20 +8,20 @@ prerequisite to everything else; they are the first pull requests.
 \label{lem:Z0-lax-monoidal}
 % planned: DgCat.cyclesZeroLaxMonoidal
 \uses{thm:complexes-monoidal, def:lax-monoidal}
-The functor $\Zz : \Ch(k) \to \Mod k$, sending a complex to the kernel of
+The functor $\Zz : \Ch(R) \to \Mod R$, sending a complex to the kernel of
 $d : V^0 \to V^1$, is lax monoidal: the tensor product of two $0$-cycles is a $0$-cycle,
-and the unit $k \to \Zz(k)$ is the identity.
+and the unit $R \to \Zz(R)$ is the identity.
 \end{lemma}
 \begin{proof}
 For $v \in \Zz V$, $w \in \Zz W$ one has $d(v \otimes w) = dv \otimes w + v \otimes dw = 0$;
-coherence reduces to the coherence of $\Ch(k)$.
+coherence reduces to the coherence of $\Ch(R)$.
 \end{proof}
 
 \begin{lemma}[$\Hz$ is lax monoidal]
 \label{lem:H0-lax-monoidal}
 % planned: DgCat.homologyZeroLaxMonoidal
 \uses{thm:complexes-monoidal, def:lax-monoidal, lem:Z0-lax-monoidal}
-The functor $\Hz : \Ch(k) \to \Mod k$ is lax monoidal: the map
+The functor $\Hz : \Ch(R) \to \Mod R$ is lax monoidal: the map
 $\Zz V \otimes \Zz W \to \Zz(V \otimes W)$ descends to
 $\Hz V \otimes \Hz W \to \Hz(V \otimes W)$ because a boundary tensored with a cycle is a
 boundary.
@@ -37,7 +37,7 @@ $\otimes$.
 \label{def:Z0-H0}
 % planned: DgCat.Z0, DgCat.H0
 \uses{def:dg-category, lem:Z0-lax-monoidal, lem:H0-lax-monoidal, thm:transport-enrichment, thm:forget-enrichment}
-For a dg-category $\cA$, $\Zz(\cA)$ is the $k$-linear category with the objects of $\cA$
+For a dg-category $\cA$, $\Zz(\cA)$ is the $R$-linear category with the objects of $\cA$
 and $\Zz(\cA)(X,Y) = \Zz(\cA(X,Y))$, obtained by transporting the enrichment along $\Zz$
 and forgetting it; $\Hz(\cA)$ is obtained in the same way from $\Hz$. There is a canonical
 functor $\Zz(\cA) \to \Hz(\cA)$, the identity on objects.
@@ -47,7 +47,7 @@ functor $\Zz(\cA) \to \Hz(\cA)$, the identity on objects.
 \label{lem:Z0-H0-complexes}
 % planned: DgCat.Z0CochainComplexIso, DgCat.H0CochainComplexIso
 \uses{def:Z0-H0, ex:dg-complexes, def:homotopy-category}
-For a $k$-algebra $B$ there are isomorphisms of categories
+For a $R$-algebra $B$ there are isomorphisms of categories
 $\Zz(\Chdg(B)) \cong \Ch(B)$ and $\Hz(\Chdg(B)) \cong \Hcat(B)$: degree-$0$ cycles of the
 Hom complex are the chain maps, and degree-$0$ boundaries are the null-homotopic ones.
 \end{lemma}
@@ -60,7 +60,7 @@ Unwind Definition~\ref{def:hom-complex} in degree $0$ and $-1$.
 \label{def:dg-functor}
 % planned: DgCat.DGFunctor
 \uses{def:dg-category, def:enriched-functor}
-A dg-functor $F : \cA \to \cB$ is a $\Ch(k)$-enriched functor: a map on objects and chain
+A dg-functor $F : \cA \to \cB$ is a $\Ch(R)$-enriched functor: a map on objects and chain
 maps $\cA(X,Y) \to \cB(FX,FY)$ compatible with composition and units. dg-functors compose,
 and dg-categories with dg-functors form the category $\dgcat$.
 \end{definition}
@@ -69,7 +69,7 @@ and dg-categories with dg-functors form the category $\dgcat$.
 \label{lem:dg-functor-Z0-H0}
 % planned: DgCat.DGFunctor.Z0map, DgCat.DGFunctor.H0map
 \uses{def:dg-functor, def:Z0-H0}
-A dg-functor $F$ induces $k$-linear functors $\Zz(F) : \Zz(\cA) \to \Zz(\cB)$ and
+A dg-functor $F$ induces $R$-linear functors $\Zz(F) : \Zz(\cA) \to \Zz(\cB)$ and
 $\Hz(F) : \Hz(\cA) \to \Hz(\cB)$, functorially in $F$.
 \end{lemma}
 \begin{proof}

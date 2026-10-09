@@ -9,9 +9,9 @@ the classical objects.
 \label{def:dg-category}
 % planned: DgCat.DGCategory
 \uses{def:enriched-category, thm:complexes-monoidal}
-A dg-category over $k$ is a category enriched over $\Ch(k)$: a type of objects, a cochain
-complex $\cA(X,Y)$ of $k$-modules for each pair of objects, and chain maps
-$\cA(X,Y) \otimes \cA(Y,Z) \to \cA(X,Z)$ and $k \to \cA(X,X)$ satisfying the enriched
+A dg-category over $R$ is a category enriched over $\Ch(R)$: a type of objects, a cochain
+complex $\cA(X,Y)$ of $R$-modules for each pair of objects, and chain maps
+$\cA(X,Y) \otimes \cA(Y,Z) \to \cA(X,Z)$ and $R \to \cA(X,X)$ satisfying the enriched
 unit and associativity axioms.
 \end{definition}
 
@@ -41,16 +41,16 @@ which Keller's formulas are stated.
 \label{ex:dg-algebra}
 % planned: DgCat.DGAlgebra, DgCat.DGAlgebra.toDGCategory
 \uses{def:dg-category, lem:leibniz}
-A dg-category with one object is the same thing as a dg-algebra: a graded $k$-algebra $A$
+A dg-category with one object is the same thing as a dg-algebra: a graded $R$-algebra $A$
 with a differential of degree $1$ satisfying the Leibniz rule. In particular an ordinary
-$k$-algebra $B$, concentrated in degree $0$, is a dg-category $\cA_B$ with one object.
+$R$-algebra $B$, concentrated in degree $0$, is a dg-category $\cA_B$ with one object.
 \end{example}
 
 \begin{example}[The dg-category of complexes]
 \label{ex:dg-complexes}
 % planned: DgCat.CochainComplex.dgCategory
 \uses{def:dg-category, def:hom-complex}
-For a $k$-algebra $B$ (more generally a $k$-linear category with the relevant coproducts),
+For a $R$-algebra $B$ (more generally a $R$-linear category with the relevant coproducts),
 $\Chdg(B)$ has as objects the complexes of right $B$-modules and as hom-complexes
 $\Chdg(B)(L,M) = \Hom(L,M)$, the Hom complex of Definition~\ref{def:hom-complex}, with
 composition of graded maps. The dg-category axioms are the statement that composition of
@@ -63,7 +63,7 @@ graded maps is a chain map for the commutator differential.
 \uses{def:dg-category}
 $\cA^{\op}$ has the same objects as $\cA$, hom-complexes $\cA^{\op}(X,Y) = \cA(Y,X)$, and
 composition of $f \in \cA^{\op}(Y,X)^p$ with $g \in \cA^{\op}(Z,Y)^q$ given by
-$(-1)^{pq} g f$. The sign is forced by the braiding of $\Ch(k)$: the opposite of an
+$(-1)^{pq} g f$. The sign is forced by the braiding of $\Ch(R)$: the opposite of an
 enriched category over a braided monoidal category composes through the braiding.
 \end{definition}
 
@@ -74,7 +74,7 @@ enriched category over a braided monoidal category composes through the braiding
 $(\cA^{\op})^{\op}$ is isomorphic to $\cA$ as a dg-category.
 \end{lemma}
 \begin{proof}
-The braiding of $\Ch(k)$ is a symmetry, so the two signs cancel.
+The braiding of $\Ch(R)$ is a symmetry, so the two signs cancel.
 \end{proof}
 
 \begin{definition}[Tensor product of dg-categories]

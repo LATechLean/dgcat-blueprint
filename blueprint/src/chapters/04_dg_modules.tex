@@ -9,7 +9,7 @@ dg-modules are right dg-modules over $\cA^{\op}$.
 % planned: DgCat.DGModule
 \uses{def:dg-functor, def:dg-op, ex:dg-complexes}
 A right dg-module over a small dg-category $\cA$ is a dg-functor
-$M : \cA^{\op} \to \Chdg(k)$. Equivalently, it is a family of complexes $M(X)$ together with
+$M : \cA^{\op} \to \Chdg(R)$. Equivalently, it is a family of complexes $M(X)$ together with
 chain maps $M(Y) \otimes \cA(X,Y) \to M(X)$ compatible with composition and units.
 \end{definition}
 
@@ -17,7 +17,7 @@ chain maps $M(Y) \otimes \cA(X,Y) \to M(X)$ compatible with composition and unit
 \label{def:dg-module-dgcat}
 % planned: DgCat.DGModule.dgCategory
 \uses{def:dg-module, def:dg-functor-category}
-$\Chdg(\cA) = \Hom(\cA^{\op}, \Chdg(k))$, the dg-category of dg-functors of
+$\Chdg(\cA) = \Hom(\cA^{\op}, \Chdg(R))$, the dg-category of dg-functors of
 Definition~\ref{def:dg-functor-category}. We write $\Hom(L,M)$ for its hom-complexes.
 \end{definition}
 
@@ -38,7 +38,7 @@ each component $L(X)^n \to M(X)^n$ is injective (surjective). Kernels and cokern
 computed objectwise and degreewise.
 \end{proposition}
 \begin{proof}
-Limits and colimits of dg-modules are computed in $\Ch(k)$ objectwise; the dg-module
+Limits and colimits of dg-modules are computed in $\Ch(R)$ objectwise; the dg-module
 structure maps are inherited. Compare mathlib's proof that functor categories into an
 abelian category are abelian.
 \end{proof}
@@ -101,7 +101,7 @@ Take $H^0$ of the isomorphism of Lemma~\ref{lem:dg-yoneda} after shifting.
 \label{prop:dg-module-ring}
 % planned: DgCat.DGModule.ringComparisonC, DgCat.DGModule.ringComparisonH
 \uses{ex:dg-algebra, def:dg-module-cat, def:dg-module-homotopy-cat, lem:Z0-H0-complexes}
-If $\cA = \cA_B$ is the one-object dg-category of a $k$-algebra $B$, then
+If $\cA = \cA_B$ is the one-object dg-category of a $R$-algebra $B$, then
 $\Ch(\cA) \cong \Ch(B)$, $\Chdg(\cA) \cong \Chdg(B)$ and $\Hcat(\cA) \cong \Hcat(B)$,
 and $X^{\wedge}$ for the unique object $X$ is the free module $B$ in degree $0$.
 \end{proposition}

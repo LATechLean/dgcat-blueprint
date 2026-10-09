@@ -10,9 +10,9 @@ visible as broken edges.
 \lean{CochainComplex}
 \mathlibok
 \leanok
-For a commutative ring $k$, $\Ch(k)$ denotes the category of $\mathbb{Z}$-indexed cochain
-complexes of $k$-modules, \texttt{CochainComplex (ModuleCat k) }$\mathbb{Z}$. Its objects are
-Keller's dg $k$-modules.
+For a commutative ring $R$, $\Ch(R)$ denotes the category of $\mathbb{Z}$-indexed cochain
+complexes of $R$-modules, \texttt{CochainComplex (ModuleCat R) }$\mathbb{Z}$. Its objects are
+Keller's dg $R$-modules.
 \end{definition}
 
 \begin{theorem}[Monoidal structure on complexes]
@@ -21,9 +21,9 @@ Keller's dg $k$-modules.
 \mathlibok
 \leanok
 \uses{def:cochain-complex}
-$\Ch(k)$ is a monoidal category with the tensor product of complexes
+$\Ch(R)$ is a monoidal category with the tensor product of complexes
 $(V \otimes W)^n = \bigoplus_{p+q=n} V^p \otimes W^q$ and differential
-$d_V \otimes 1 + 1 \otimes d_W$ with Koszul signs, and unit the complex $k$ in degree $0$.
+$d_V \otimes 1 + 1 \otimes d_W$ with Koszul signs, and unit the complex $R$ in degree $0$.
 \end{theorem}
 
 \begin{definition}[Enriched categories]
